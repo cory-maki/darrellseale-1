@@ -1,0 +1,12 @@
+# Extensionless URLs -> .html
+/about    /about.html    301!
+/adaptive-diving-accessible-scuba    /adaptive-diving-accessible-scuba.html    301!
+/adaptive-diving-patriot-divers    /adaptive-diving-patriot-divers.html    301!
+/contact    /contact.html    301!
+/global-citizenship-community-impact    /global-citizenship-community-impact.html    301!
+/leadership-beyond-service    /leadership-beyond-service.html    301!
+/privacy    /privacy.html    301!
+/reef-conservation-dive-habits    /reef-conservation-dive-habits.html    301!
+/scuba-instructor-journey    /scuba-instructor-journey.html    301!
+/service-through-action-scuba-diving    /service-through-action-scuba-diving.html    301!
+/index    /    301!
